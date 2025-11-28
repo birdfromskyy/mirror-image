@@ -1,0 +1,14 @@
+mirror-image
+mirror-image.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/build/
+/dist/
